@@ -1,0 +1,6 @@
+.local/
+node_modules/
+projects/*/node_modules/
+projects/*/.forj/
+projects/*/worktrees/
+.env
