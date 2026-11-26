@@ -2,5 +2,25 @@
   "name": "haushalt",
   "description": "",
   "version": 1,
-  "createdAt": "2026-11-26T23:16:26.000Z"
+  "createdAt": "2026-11-26T23:16:26.000Z",
+  "agents": {
+    "instances": {
+      "pi": {
+        "ready": true
+      },
+      "claude": {
+        "disabled": true
+      },
+      "maki": {
+        "ready": true
+      }
+    }
+  },
+  "sandbox": {
+    "instances": {
+      "microsandbox": {
+        "ready": true
+      }
+    }
+  }
 }
